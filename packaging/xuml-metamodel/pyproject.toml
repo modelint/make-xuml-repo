@@ -1,0 +1,28 @@
+[build-system]
+requires      = ["setuptools>=77.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xuml-metamodel"
+version = "1.0.0"                     # == schema_version; kept in sync by build_package.py
+description = "Empty Shlaer-Mellor metamodel schema (mmdb.ral) and its generated named tuples"
+readme = "README.md"
+authors = [{ name = "Leon Starr", email = "leon_starr@modelint.com" }]
+license = { file = "LICENSE" }
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+]
+keywords = ["executable uml", "metamodel", "shlaer-mellor", "xuml", "mbse"]
+requires-python = ">=3.11,<3.14"
+dependencies = []                     # pure data + tuple defs; no runtime deps
+
+[project.urls]
+repository = "https://github.com/modelint/make-xuml-repo"
+
+[tool.setuptools]
+packages = ["xuml_metamodel"]
+
+[tool.setuptools.package-data]
+xuml_metamodel = ["mmdb.ral"]

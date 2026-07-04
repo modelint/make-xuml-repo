@@ -95,6 +95,13 @@ class Metamodel:
         from a parse of the metamodel xcm file
         :return:
         """
+        # Read the metamodel schema version. This is independent of the make_xuml_repo
+        # tool version and is bumped only when the metamodel classes/attributes change.
+        # We stamp it into the generated mmclass_nt.py so the imported module self-reports
+        # which metamodel schema it was built against (for provenance/logging, not a runtime check).
+        schema_version = (cls.mm_home / "schema_version.txt").read_text().strip()
+        cls.mmclass_ntuples.insert(4, f'\nmetamodel_version = "{schema_version}"\n')
+
         # Create a TclRAL session with an empty tclral
         cls.db = Database.open_session(mmdb)
 
