@@ -1,7 +1,7 @@
 # Make a Shlaer-Mellor Executable UML Model Repository
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/modelint/make-xuml-repo/main/docs/images/readme-images/makexumlrepo.png"
+  <img src="https://raw.githubusercontent.com/modelint/make-xuml-repo/main/docs/images/readme-images/blueprint-makexumlrepo.png"
        alt="makexumlrepo parses a set of *.xcm class model files (one per subsystem) into an empty metamodel database (mmdb.ral) and generated named tuples (mmclass_nt.py)"
        width="720">
 </p>
