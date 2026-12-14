@@ -4,7 +4,7 @@ metadata
     Document ID : mint.sm-meta.class.td.1
     Version : 5.2.1
     /// Creation date : June 27, 2017
-    Modification date : September 2, 2025
+    Modification date : December 14, 2026
     Organization : Model Integration, LLC / www.modelint.com
     Copyright notice > MIT
     Organization logo > mint
@@ -38,13 +38,13 @@ attributes
 --
 class Attribute Reference
 attributes
-    From attribute : Attribute Name {I, I2, R21}
+    From attribute : Attribute Name {I, R21}
     From class : Type Name {I, I2, R21, R23}
-    To attribute : Attribute Name {I, R21c}
-    To class : Type Name {I, R21c, R23}
-    Domain : Domain Name {I, R21, R23}
+    To attribute : Attribute Name {I2, R21c}
+    To class : Type Name {R21c, R23}
+    Domain : Domain Name {I, I2, R21, R23}
     To identifier : ID Number {R21}
-    Ref : Reference Type {I2, R23}
+    Ref : Reference Type {I, I2, R23}
     Rnum : Relationship Number {I, I2, R23}
 --
 class Class
@@ -224,9 +224,9 @@ relationships
     Subclass Classification Value.(Subclass, Generalization, Domain) -> Subclass.(Class, Rnum, Domain)
 --
     R34
-    values are constrained by, 1 Scalar Type
+    values are constrained by, 1 Scalar
     constrains values of, Mc Attribute
-    Attribute.(Type, Domain) -> Scalar Type.(Name, Domain)
+    Attribute.(Scalar, Domain) -> Scalar.(Name, Domain)
 --
     R35
     sets value of, 1 Non Derived Attribute
