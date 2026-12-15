@@ -83,7 +83,7 @@ attributes
 --
 relationships
     R875
-    Selection +
+    Select Action +
         Single Select
         Many Select
     <subclass>.(ID, Activity, Domain) -> Select Action.(ID, Activity, Domain)

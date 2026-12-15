@@ -145,13 +145,13 @@ relationships
 --
     R787
     sets reference to, 1 T Ref Instance
-    reference is set by, 1 Associative Reference Action
-    Associative Reference Action.(T instance, Activity, Domain) -> T Ref Instance.(Flow, Activity, Domain)
+    reference is set by, 1 New Associative Reference Action
+    New Associative Reference Action.(T instance, Activity, Domain) -> T Ref Instance.(Flow, Activity, Domain)
 --
     R788
     sets reference to, 1 P Ref Instance
-    reference is set by, 1 Associative Reference Action
-    Associative Reference Action.(P instance, Activity, Domain) -> P Ref Instance.(Flow, Activity, Domain)
+    reference is set by, 1 New Associative Reference Action
+    New Associative Reference Action.(P instance, Activity, Domain) -> P Ref Instance.(Flow, Activity, Domain)
 --
     R789
     has reference updated by, Mc Update Reference Action

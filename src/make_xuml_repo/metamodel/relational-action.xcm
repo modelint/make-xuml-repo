@@ -202,7 +202,7 @@ attributes
 relationships
     R1150
     Table Action +
-        Table Restrict
+        Restrict Action
         Project Action
         Rank Restrict Action
         Rename Action
@@ -257,7 +257,7 @@ relationships
     Table Action.(Output flow, Activity, Domain) -> Relation Flow.(ID, Activity, Domain)
 --
     R1159
-    Restriction Criterion +
+    Criterion +
         Comparison Criterion
         Equivalence Criterion
     <subclass>.(ID, Action, Activity, Domain) -> Criterion.(ID, Action, Activity, Domain)

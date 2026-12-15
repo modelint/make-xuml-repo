@@ -119,7 +119,7 @@ relationships
     R5
     defines values in, 1 Modeled Domain
     has values defined by, Mc Type
-    Type.Domain -> Domain.Name
+    Type.Domain -> Modeled Domain.Name
 --
     R6
     is proxy for external interaction with, 1 Modeled Domain

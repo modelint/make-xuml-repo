@@ -192,8 +192,8 @@ relationships
     Real State Activity +
         Lifecycle Activity
         Multiple Assigner Activity
-        Assigner Activity
-    <subclass>.(Anum, Domain) -> State Activity.(Anum, Domain)
+        Single Assigner Activity
+    <subclass>.(Anum, Domain) -> Real State Activity.(Anum, Domain)
 --
     R835
     defines input into, 1 Method

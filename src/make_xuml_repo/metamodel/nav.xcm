@@ -157,7 +157,7 @@ relationships
 --
     R927
     Hop +
-        Assocation Hop
+        Association Hop
         Generalization Hop
     <subclass>.(Number, Path, Domain) -> Hop.(Number, Path, Domain)
 --

@@ -82,7 +82,7 @@ relationships
     R1003
     reads value of, M Attribute
     has value read by, Mc Read Action
-    1 Attribute Access
+    1 Attribute Read Access
     Attribute Read Access.(Attribute, Class, Domain) -> Attribute.(Name, Class, Domain)
     Attribute Read Access.(Read action, Activity, Domain) -> Read Action.(ID, Activity, Domain)
 --

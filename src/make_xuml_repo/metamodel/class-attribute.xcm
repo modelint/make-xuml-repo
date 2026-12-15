@@ -2,7 +2,7 @@ metadata
     Title : Class and Attribute Subsystem / Shlaer-Mellor Metamodel
     Author : Leon Starr
     Document ID : mint.sm-meta.class.td.1
-    Version : 5.2.1
+    Version : 5.3.0
     /// Creation date : June 27, 2017
     Modification date : December 14, 2026
     Organization : Model Integration, LLC / www.modelint.com
@@ -231,7 +231,7 @@ relationships
     R35
     sets value of, 1 Non Derived Attribute
     has value set by, 1c Default Initial Value
-    Default Initial Value.(Attribute, Class, Domain) -> Attribute.(Name, Class, Domain)
+    Default Initial Value.(Attribute, Class, Domain) -> Non Derived Attribute.(Name, Class, Domain)
 --
     R36
     is defined on, 1 Class

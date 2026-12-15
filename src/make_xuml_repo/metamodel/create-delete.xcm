@@ -147,14 +147,14 @@ relationships
     R980
     Attribute Initialization +
         Explicit Initialization
-        Initialization By Reference
+        Reference Initialization
         Default Initialization
     <subclass>.(Create action, Activity, Attribute, Class, Domain) -> Attribute Initialization.(Create action, Activity, Attribute, Class, Domain)
 --
     R983
     deletes instances referenced in, 1 Instance Flow
     is source of instances to, 1c Delete Action
-    Deletion Action.(Flow, Activity, Domain) -> Instance Flow.(ID, Activity, Domain)
+    Delete Action.(Flow, Activity, Domain) -> Instance Flow.(ID, Activity, Domain)
 --
     R984
     supplies value for, Mc Explicit Initialization

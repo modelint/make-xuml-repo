@@ -65,10 +65,10 @@ relationships
     General Computation.(Result flow, Activity, Domain) -> Scalar Flow.(ID, Activity, Domain)
 --
     R1102
-    Computation +
+    Computation Action +
         General Computation
         Boolean Partition
-    <subclass>.(ID, Activity, Domain) -> Computation.(ID, Activity, Domain)
+    <subclass>.(ID, Activity, Domain) -> Computation Action.(ID, Activity, Domain)
 --
     R1103
     outputs true value in, 1 Scalar Flow

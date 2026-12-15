@@ -246,5 +246,5 @@ relationships
     R519
     creates instance transitioning from, 1 Initial Pseudo State
     creates instance with, 1 Delegated Creation Activity
-    Initial Psuedo State.(Creation activity, Domain) -> Delegated Creation Activity.(Anum, Domain)
+    Initial Pseudo State.(Creation activity, Domain) -> Delegated Creation Activity.(Anum, Domain)
 --

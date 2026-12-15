@@ -146,9 +146,9 @@ relationships
     R1026
     feeds each iterated instance via, 1 Single Instance Flow
     delivers each iterated instance from, 1c Iterator
-    1 Iteration Instance Flow
-    Iteration Instance Flow.(ID, Activity, Domain) -> Single Instance Flow.(ID, Activity, Domain)
-    Iteration Instance Flow.(Action, Activity, Domain) -> Iterator.(ID, Activity, Domain)
+    1 Iterated Instance Flow
+    Iterated Instance Flow.(Flow, Activity, Domain) -> Single Instance Flow.(ID, Activity, Domain)
+    Iterated Instance Flow.(Iterator, Activity, Domain) -> Iterator.(ID, Activity, Domain)
 --
     R1027
     Iterator +
