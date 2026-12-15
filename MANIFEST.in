@@ -1,3 +1,4 @@
 include src/make_xuml_repo/log.conf
 include src/make_xuml_repo/metamodel/*
 include src/make_xuml_repo/layout/*
+exclude src/make_xuml_repo/layout/*.svg
