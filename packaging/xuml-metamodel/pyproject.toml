@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "xuml-metamodel"
-version = "1.0.0"                     # == schema_version; kept in sync by build_package.py
+version = "1.0.1"                     # == schema_version; kept in sync by build_package.py
 description = "Empty Shlaer-Mellor metamodel schema (mmdb.ral) and its generated named tuples"
 readme = "README.md"
 authors = [{ name = "Leon Starr", email = "leon_starr@modelint.com" }]
